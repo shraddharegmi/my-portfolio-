@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Library Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Library Management System</title>
+
+    <!-- Linking CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+       <header class="header">
+        <img src="logo.jpg" alt="Library Logo" class="logo">
+        
+        <div class="header-text">
+            <h1 class="library-name">E-Library</h1>
+            <p class="tagline">Your Gateway to Knowledge and Learning</p>
+        </div>
+    </header>
+
+    <!-- Introduction Section -->
+    <section class="intro">
+        <h2 class="intro-title">Welcome to Our Library</h2>
+
+        <p class="intro-text">
+            Empowering students through knowledge, our campus library offers a peaceful
+            space for focused study, research, and discovery. Explore our extensive 
+            collection of textbooks, academic journals, and e-resources to assist your academic journey.
+            Explore knowledge and make reading a habit!
+        </p>
+    </section>
+
+    <!-- Book Registration Section -->
+    <section class="registration">
+
+        <h2 class="form-title">Book Registration Form</h2>
+
+        <form class="book-form">
+              <label> Name:</label>
+            <input type="text" placeholder="Enter your name" required>
+              <label>Student ID:</label>
+            <input type="text" placeholder="Enter your campus roll no" required>
+              <label>Faculty:</label>
+            <select required>
+                <option value="">Select Faculty</option>
+                <option>BCT</option><option>BEI</option><option>BME</option><option>BAR</option><option>BCE</option> <option>BIE</option>
+            </select>
+
+            <label>Book Name:</label>
+            <input type="text" placeholder="Enter book name" required>
+
+            <label>Author Name:</label>
+            <input type="text" placeholder="Enter author name" required>
+
+            <label>Book ID:</label>
+            <input type="text" placeholder="Enter book ID" required>
+
+
+            
+
+            <button type="submit" class="submit-btn">
+               Submit
+            </button>
+
+        </form>
+  <!-- Student details Table Section -->
+    </section>
+    <section class ="text"> 
+        <h2 class="student details"> Student Details</h2>
+        <table>
+         <tr>
+            <th>S.N</th> <th>Name</th> <th>Student ID</th> <th>Faculty</th> <th>Book Name</th> 
+        </tr>
+        <tr>
+            <td>1</td> <td>Shraddha Regmi</td> <td>12345</td> <td>BCT</td> <td>Introduction to Programming</td>
+        </tr>
+        <tr>
+            <td>2</td> <td>Purnika Poudel</td> <td>67890</td> <td>BEI</td> <td>Data Structures and Algorithms</td>
+        </tr>
+        <tr>
+            <td>3</td> <td>Bishnu Bhandari</td> <td>54321</td> <td>BME</td> <td>Database Management Systems</td>
+        </tr>
+        <tr>
+            <td>4</td> <td>Sunita Thapa</td> <td>98765</td> <td>BAR</td> <td>Operating Systems</td>
+        </tr>
+        <tr>
+            <td>5</td> <td>Tika Gautam</td> <td>24680</td> <td>BCE</td> <td>Computer Networks</td>
+        </table>
+    </section>
+
+    <!-- Book Table Section -->
+    <section class="book-table-section" border="1">
+        <h2 class="registered book title">Registered Books</h2>
+        <table>
+                <tr>
+                <th>Book Name</th> <th>Book ID</th>  <th>Author Name</th> <th> Publication Name</th>
+                </tr>
+                <tr>
+                <td>Introduction to Programming</td> <td>101</td> <td>John </td> <td>Heritage</td> 
+                </tr>
+                <tr>
+                <td>Data Structures and Algorithms</td> <td>102</td> <td>Jane Smith</td> <td>Deepmala</td> 
+                </tr>
+                <tr>
+                <td>Database Management Systems</td> <td>103</td> <td>Michael Johnson</td> <td>Pinnacle</td>
+                </tr>
+                <tr>
+                <td>Operating Systems</td> <td>104</td> <td>Emily Davis</td> <td>Ashmita</td>
+                </tr>
+                <tr>
+                <td>Computer Networks</td> <td>105</td> <td>William Brown</td> <td>Nirmala</td>
+                </tr>
+          
+        </table>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>© 2026 E-Library | All Rights Reserved<br> contact: info@elibrary.com, 98xxxxxxxx</p>
+
+    </footer>
+
+</body>
+</html>
+
